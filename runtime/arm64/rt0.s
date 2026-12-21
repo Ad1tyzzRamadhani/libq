@@ -1,4 +1,6 @@
+.text
 .extern main
+.global _start
 
 .text
 _start:
