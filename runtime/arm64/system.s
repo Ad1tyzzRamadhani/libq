@@ -4,7 +4,6 @@ __free_list_head:
     .quad 0
 
 .text
-.global _start
 .global panic
 .global __qalloc
 .global __qfree
